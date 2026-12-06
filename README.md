@@ -2,13 +2,15 @@
 
 **Dungeon maps, fishing, and auction prices for World of Warcraft Forever.**
 
-[**Download Camelas WoW Companion 1.0 for Windows**](https://github.com/caioklein/Camelas-WoW-Companion/releases/tag/v1.0.0)
+[**Download Camelas WoW Companion for Windows**](https://github.com/caioklein/Camelas-WoW-Companion/releases/latest)
 
 ## Get started
 
-1. Download **Camelas-WoW-Companion-1.0.7z** from the release and extract it somewhere you can find again.
-2. Open the extracted **AddOns** folder. Copy **CamelasMoneyMaker** and **DungeonMapPositionTracker** into your WoW Forever `Interface\AddOns` folder. Restart WoW and enable both addons on the character select screen. Install and enable **Auctionator** separately if you want to use Money Maker.
-3. Open **Companion App** and run **Camelas WoW Companion.exe**. Keep the `_internal` folder beside the EXE.
+1. Download the standalone **Camelas-WoW-Companion-windows-x64.exe**. To install the dungeon addon too, download the bundle and extract it somewhere you can find again.
+2. Copy **DungeonMapPositionTracker** from the bundle's **AddOns** folder to your WoW Forever `Interface\AddOns` folder. Restart WoW and enable the addon. Install and enable **Auctionator** for Money Maker.
+3. Open the companion. If you have an older build, keep its `data` folder beside the new EXE to carry over your settings and price history.
+
+The companion checks for releases at startup. Use **Check for updates** to check on demand. New versions install in place and restart the app. An active Fishing Mode session can finish first.
 
 ## In the companion
 
@@ -23,6 +25,8 @@ Press **M** in a dungeon to see its parchment map. Use **Route** for the suggest
 Open Money Maker and click **Select AddOns folder** to point it at your WoW Forever `Interface\AddOns` folder. Run a full scan in Auctionator, then type `/reload` in WoW to save it. Money Maker picks up the saved prices automatically. **Refresh Auctionator** checks again on demand.
 
 Click a table heading to sort prices or trends, favorite items you watch, and click a buyout to see its price history. Right-click a crafted item and choose **Crafting cost** to compare its materials with the estimated sale value.
+
+Money Maker saves its own copy of each imported scan. Let WoW save each scan you want to keep.
 
 ![Money Maker tab showing ore prices, price changes, and a favorite item](docs/screenshots/money-maker.png)
 
