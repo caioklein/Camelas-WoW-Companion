@@ -18,6 +18,8 @@ The companion checks for releases at startup. Use **Check for updates** to check
 
 Press **M** in a dungeon to see its parchment map. Use **Route** for the suggested path, click a boss skull to see the route to that boss, or use a stair marker to change floors. Keep the companion running and the minimap visible for live player tracking. The camel minimap button lets you browse supported maps from anywhere.
 
+Blackrock Depths live tracking works across all 16 surveyed areas in 2D and 3D with Dungeon Map Position Tracker 1.1.4. With Questie and QuestieDB enabled, choose **Quests** on a 2D map to see active objectives. Verified locations appear as map pins.
+
 ![Dungeon Maps tab displaying the Deadmines parchment map and live tracking controls](docs/screenshots/dungeon-maps.png)
 
 ### Money Maker
