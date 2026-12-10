@@ -18,7 +18,7 @@ The companion checks for releases at startup. Use **Check for updates** to check
 
 Press **M** in a dungeon to see its parchment map. Use **Route** for the suggested path, click a boss skull to see the route to that boss, or use a stair marker to change floors. Keep the companion running and the minimap visible for live player tracking. The camel minimap button lets you browse supported maps from anywhere.
 
-Use Dungeon Map Position Tracker 1.1.5 for improved tracking across all 34 supported instances, including the surveyed floors of Blackrock Depths, Blackrock Spire, and Sunken Temple. With Questie and QuestieDB enabled, choose **Quests** on a 2D map to see active objectives. Verified locations appear as map pins.
+The latest bundle includes Dungeon Map Position Tracker 1.1.6. The companion recognizes Scholomance's entrance on floor 1 and checks walkable surfaces in Lower Blackrock Spire when the minimap shows overlapping terrain. With Questie and QuestieDB enabled, choose **Quests** on a 2D map to see active objectives. Verified locations appear as map pins.
 
 ![Dungeon Maps tab displaying the Deadmines parchment map and live tracking controls](docs/screenshots/dungeon-maps.png)
 
